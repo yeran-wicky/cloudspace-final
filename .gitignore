@@ -1,0 +1,10 @@
+target/
+frontend/node_modules/
+frontend/dist/
+*.class
+.env
+*.log
+.idea/
+*.iml
+GitOps/
+.claude/skills/
