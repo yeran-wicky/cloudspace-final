@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" version="26.0.0">
+  <diagram id="novacorp" name="Production architecture">
+    <mxGraphModel dx="1540" dy="960" grid="0" page="1" pageWidth="1540" pageHeight="976" pageScale="1" background="#ffffff" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" value="NovaCorp ERP on Azure" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=38;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="28" y="15" width="1000" height="50" />
+        </mxCell>
+        <mxCell id="sub" parent="1" value="Target production architecture  ·  CloudSpace v2.0" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="30" y="68" width="760" height="28" />
+        </mxCell>
+        <mxCell id="legend" parent="1" value="&lt;b&gt;Legend&lt;/b&gt;　&lt;span style=&quot;color:#2275a7&quot;&gt;━━▶&lt;/span&gt;  Request or private access　 &lt;span style=&quot;color:#147c76&quot;&gt;┄┄▶&lt;/span&gt;  Event stream" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="840" y="55" width="667" height="34" />
+        </mxCell>
+        <mxCell id="region" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FAFCFE;strokeColor=#8097A7;strokeWidth=1.5;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="176" y="115" width="1334" height="703" />
+        </mxCell>
+        <mxCell id="reglab" parent="1" value="Azure region" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="196" y="123" width="250" height="28" />
+        </mxCell>
+        <mxCell id="regdetail" parent="1" value="Assigned region with availability-zone support" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="451" y="124" width="1034" height="26" />
+        </mxCell>
+        <mxCell id="vnet" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#729DB3;strokeWidth=1.5;dashed=1;" vertex="1">
+          <mxGeometry as="geometry" x="195" y="160" width="1295" height="469" />
+        </mxCell>
+        <mxCell id="vnetlab" parent="1" value="Azure Virtual Network" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="211" y="166" width="300" height="27" />
+        </mxCell>
+        <mxCell id="vnethint" parent="1" value="Network security groups restrict traffic between subnets" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="660" y="166" width="807" height="27" />
+        </mxCell>
+        <mxCell id="edge-sub" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFF9EF;strokeColor=#D8BA81;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="214" y="205" width="213" height="308" />
+        </mxCell>
+        <mxCell id="edgelab" parent="1" value="Public ingress subnet" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#815A1E;" vertex="1">
+          <mxGeometry as="geometry" x="225" y="217" width="190" height="28" />
+        </mxCell>
+        <mxCell id="app-sub" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#EFF7FB;strokeColor=#9CBCCD;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="458" y="205" width="1010" height="308" />
+        </mxCell>
+        <mxCell id="aca-icon" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/other/Container_App_Environments.svg;" vertex="1">
+          <mxGeometry as="geometry" x="474" y="217" width="30" height="30" />
+        </mxCell>
+        <mxCell id="acalab" parent="1" value="Azure Container Apps" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="516" y="214" width="325" height="33" />
+        </mxCell>
+        <mxCell id="acahint" parent="1" value="Private app subnet  ·  Internal environment" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="880" y="215" width="568" height="30" />
+        </mxCell>
+        <mxCell id="user" parent="1" value="&lt;div style=&quot;font-size:19px&quot;&gt;&lt;b&gt;Employee&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;height:5px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#496477&quot;&gt;Web browser&lt;/div&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;spacing=8;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#122F48;fillColor=#F3F6F8;strokeColor=#A4BBC8;strokeWidth=1.5;" vertex="1">
+          <mxGeometry as="geometry" x="19" y="325" width="130" height="96" />
+        </mxCell>
+        <mxCell id="waf" parent="1" value="&lt;div style=&quot;font-size:18px&quot;&gt;&lt;b&gt;Azure Application&lt;br&gt;Gateway&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;height:5px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#496477&quot;&gt;WAF v2 · HTTPS&lt;/div&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;spacing=8;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#122F48;fillColor=#FFFFFF;strokeColor=#C19C58;strokeWidth=1.5;" vertex="1">
+          <mxGeometry as="geometry" x="229" y="323" width="183" height="100" />
+        </mxCell>
+        <mxCell id="wafico" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/networking/Application_Gateways.svg;" vertex="1">
+          <mxGeometry as="geometry" x="298" y="260" width="45" height="45" />
+        </mxCell>
+        <mxCell id="wafdesc" parent="1" value="Public IP with Azure&lt;br&gt;DDoS IP Protection" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="223" y="439" width="195" height="52" />
+        </mxCell>
+        <mxCell id="react" parent="1" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;React frontend&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;height:5px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#496477&quot;&gt;Nginx serves the web app&lt;/div&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;spacing=8;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#122F48;fillColor=#FFFFFF;strokeColor=#A4BBC8;strokeWidth=1.5;" vertex="1">
+          <mxGeometry as="geometry" x="575" y="264" width="235" height="71" />
+        </mxCell>
+        <mxCell id="api" parent="1" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Spring API gateway&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;height:5px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#496477&quot;&gt;Validates the access token&lt;/div&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;spacing=8;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#122F48;fillColor=#FFFFFF;strokeColor=#A4BBC8;strokeWidth=1.5;" vertex="1">
+          <mxGeometry as="geometry" x="575" y="359" width="235" height="87" />
+        </mxCell>
+        <mxCell id="services" parent="1" value="&lt;div style=&quot;font-size:22px&quot;&gt;&lt;b&gt;Seven ERP services&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;height:5px&quot;&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#496477&quot;&gt;&lt;b&gt;Identity&lt;/b&gt; issues tokens for sign-in.&lt;br&gt;&lt;b&gt;Sales&lt;/b&gt; gets prices from &lt;b&gt;Master Data&lt;/b&gt; and reserves stock in &lt;b&gt;Inventory&lt;/b&gt;.&lt;br&gt;&lt;b&gt;Procurement&lt;/b&gt; receives stock into &lt;b&gt;Inventory&lt;/b&gt;.&lt;br&gt;&lt;b&gt;Finance&lt;/b&gt; posts entries. &lt;b&gt;Reporting&lt;/b&gt; updates summaries.&lt;/div&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;spacing=8;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#122F48;fillColor=#FFFFFF;strokeColor=#6B9DB6;strokeWidth=1.5;" vertex="1">
+          <mxGeometry as="geometry" x="921" y="267" width="516" height="179" />
+        </mxCell>
+        <mxCell id="zoneintro" parent="1" value="Zone-redundant apps" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="478" y="464" width="193" height="32" />
+        </mxCell>
+        <mxCell id="zone0" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#9CBCCD;strokeWidth=1;dashed=1;" vertex="1">
+          <mxGeometry as="geometry" x="668" y="466" width="105" height="29" />
+        </mxCell>
+        <mxCell id="zl0" parent="1" value="AZ 1 · replica" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="668" y="466" width="105" height="29" />
+        </mxCell>
+        <mxCell id="zone1" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#9CBCCD;strokeWidth=1;dashed=1;" vertex="1">
+          <mxGeometry as="geometry" x="783" y="466" width="105" height="29" />
+        </mxCell>
+        <mxCell id="zl1" parent="1" value="AZ 2 · replica" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="783" y="466" width="105" height="29" />
+        </mxCell>
+        <mxCell id="scale" parent="1" value="2+ replicas per critical app · Autoscale on HTTP load or event lag" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="897" y="462" width="537" height="38" />
+        </mxCell>
+        <mxCell id="pe" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#E7F4F2;strokeColor=#77A9A4;strokeWidth=1.5;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="214" y="546" width="1254" height="62" />
+        </mxCell>
+        <mxCell id="pelab" parent="1" value="5　Private endpoint subnet" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=21;fontStyle=1;fontColor=#195D59;" vertex="1">
+          <mxGeometry as="geometry" x="231" y="552" width="370" height="45" />
+        </mxCell>
+        <mxCell id="pedesc" parent="1" value="Azure Private Link + private DNS  ·  Public access disabled on the services below" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=0;fontColor=#275B5A;" vertex="1">
+          <mxGeometry as="geometry" x="615" y="552" width="830" height="45" />
+        </mxCell>
+        <mxCell id="e-user" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="user" target="waf">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hop1" parent="1" value="1 · HTTPS" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#2275A7;" vertex="1">
+          <mxGeometry as="geometry" x="148" y="337" width="78" height="27" />
+        </mxCell>
+        <mxCell id="e-ui" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=1;exitY=0.28;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="waf" target="react">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="452" y="351" />
+              <mxPoint x="452" y="299.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hop2" parent="1" value="2 · Page  /" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#2275A7;" vertex="1">
+          <mxGeometry as="geometry" x="460" y="267" width="104" height="26" />
+        </mxCell>
+        <mxCell id="e-api" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=1;exitY=0.76;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="waf" target="api">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="450" y="399" />
+              <mxPoint x="450" y="402.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hop3" parent="1" value="3 · /api/*" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#2275A7;" vertex="1">
+          <mxGeometry as="geometry" x="463" y="367" width="99" height="26" />
+        </mxCell>
+        <mxCell id="e-service" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=1;exitY=0.5;entryX=0;entryY=0.757;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="api" target="services">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hop4" parent="1" value="4 · Route" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#2275A7;" vertex="1">
+          <mxGeometry as="geometry" x="817" y="367" width="96" height="25" />
+        </mxCell>
+        <mxCell id="e-pe" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=1;exitY=0.8;entryX=0.988835725677831;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="services" target="pe">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1454" y="410.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gateway-private" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=0;exitY=0.88;entryX=0.19776714513556617;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="api" target="pe">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="462" y="435.56" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="response" parent="1" value="HTTPS responses return along the same route." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="595" y="513" width="825" height="32" />
+        </mxCell>
+        <mxCell id="db" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#91B8B6;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="200" y="662" width="276" height="138" />
+        </mxCell>
+        <mxCell id="dbico" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/databases/Azure_Database_PostgreSQL_Server.svg;" vertex="1">
+          <mxGeometry as="geometry" x="324.0" y="673" width="28" height="28" />
+        </mxCell>
+        <mxCell id="dbtitle" parent="1" value="Azure Database for PostgreSQL" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="204" y="704" width="268" height="26" />
+        </mxCell>
+        <mxCell id="dbdesc" parent="1" value="Flexible Server · SQL over TLS&lt;br&gt;One database and role per service.&lt;br&gt;Zone standby + point-in-time restore." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="205" y="733" width="266" height="58" />
+        </mxCell>
+        <mxCell id="access-db" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=0.09888357256778309;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="pe" target="db">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="redis" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#91B8B6;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="487" y="662" width="199" height="138" />
+        </mxCell>
+        <mxCell id="redis-emblem" parent="1" value="Redis" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#9B3544;" vertex="1">
+          <mxGeometry as="geometry" x="497" y="672" width="179" height="29" />
+        </mxCell>
+        <mxCell id="redistitle" parent="1" value="Azure Managed Redis" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="491" y="704" width="191" height="26" />
+        </mxCell>
+        <mxCell id="redisdesc" parent="1" value="TLS · Gateway rate limits.&lt;br&gt;Planned cache for&lt;br&gt;inventory reads." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="492" y="733" width="189" height="58" />
+        </mxCell>
+        <mxCell id="access-redis" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=0.2970494417862839;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="pe" target="redis">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hub" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#91B8B6;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="697" y="662" width="278" height="138" />
+        </mxCell>
+        <mxCell id="hubico" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/analytics/Event_Hubs.svg;" vertex="1">
+          <mxGeometry as="geometry" x="822.0" y="673" width="28" height="28" />
+        </mxCell>
+        <mxCell id="hubtitle" parent="1" value="Azure Event Hubs" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="701" y="704" width="270" height="26" />
+        </mxCell>
+        <mxCell id="hubdesc" parent="1" value="Kafka over TLS · Sales, Inventory&lt;br&gt;and Procurement publish. Finance&lt;br&gt;and Reporting consume by topic." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="702" y="733" width="268" height="58" />
+        </mxCell>
+        <mxCell id="access-hub" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#147C76;dashed=1;exitX=0.4960127591706539;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="pe" target="hub">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="blob" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#91B8B6;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="986" y="662" width="231" height="138" />
+        </mxCell>
+        <mxCell id="blobico" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/storage/Storage_Accounts.svg;" vertex="1">
+          <mxGeometry as="geometry" x="1087.5" y="673" width="28" height="28" />
+        </mxCell>
+        <mxCell id="blobtitle" parent="1" value="Azure Blob Storage" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="990" y="704" width="223" height="26" />
+        </mxCell>
+        <mxCell id="blobdesc" parent="1" value="HTTPS · Planned private&lt;br&gt;invoice and report files.&lt;br&gt;Soft delete + versioning." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="991" y="733" width="221" height="58" />
+        </mxCell>
+        <mxCell id="access-blob" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=0.7077352472089314;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="pe" target="blob">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="vault" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#91B8B6;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="1228" y="662" width="258" height="138" />
+        </mxCell>
+        <mxCell id="vaultico" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/security/Key_Vaults.svg;" vertex="1">
+          <mxGeometry as="geometry" x="1343.0" y="673" width="28" height="28" />
+        </mxCell>
+        <mxCell id="vaulttitle" parent="1" value="Azure Key Vault" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="1232" y="704" width="250" height="26" />
+        </mxCell>
+        <mxCell id="vaultdesc" parent="1" value="HTTPS · Managed identities&lt;br&gt;read scoped JWT signing keys&lt;br&gt;and database credentials." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="1233" y="733" width="248" height="58" />
+        </mxCell>
+        <mxCell id="access-vault" parent="1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2275A7;dashed=0;exitX=0.9114832535885168;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;fontSize=15;fontColor=#122F48;labelBackgroundColor=#FFFFFF;" edge="1" source="pe" target="vault">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="opsline" parent="1" value="" style="rounded=1;arcSize=4;fillColor=#F4F7FA;strokeColor=#C0CDD6;strokeWidth=1;dashed=0;" vertex="1">
+          <mxGeometry as="geometry" x="177" y="837" width="1333" height="97" />
+        </mxCell>
+        <mxCell id="acr-icon" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/containers/Container_Registries.svg;" vertex="1">
+          <mxGeometry as="geometry" x="198" y="855" width="32" height="32" />
+        </mxCell>
+        <mxCell id="delivery" parent="1" value="Release pipeline" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="242" y="848" width="570" height="30" />
+        </mxCell>
+        <mxCell id="delivery2" parent="1" value="GitHub Actions (OIDC) builds and scans images → Azure Container Registry.&lt;br&gt;Azure Container Apps pulls the approved image with a managed identity." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="198" y="883" width="684" height="43" />
+        </mxCell>
+        <mxCell id="monitor-icon" parent="1" value="" style="shape=image;aspect=fixed;image=img/lib/azure2/monitor/Monitor.svg;" vertex="1">
+          <mxGeometry as="geometry" x="885" y="854" width="31" height="31" />
+        </mxCell>
+        <mxCell id="observ" parent="1" value="Azure Monitor" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#122F48;" vertex="1">
+          <mxGeometry as="geometry" x="930" y="848" width="430" height="30" />
+        </mxCell>
+        <mxCell id="observ2" parent="1" value="Application Insights traces requests. Log Analytics collects logs.&lt;br&gt;Latency and error alerts notify the on-call team." style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="885" y="883" width="598" height="43" />
+        </mxCell>
+        <mxCell id="foot" parent="1" value="CLOUDSPACE v2.0   /   NOVACORP" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontStyle=1;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="29" y="944" width="470" height="20" />
+        </mxCell>
+        <mxCell id="foot2" parent="1" value="Production design  ·  Deployment status is tracked separately" style="text;html=1;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=0;fontColor=#496477;" vertex="1">
+          <mxGeometry as="geometry" x="829" y="941" width="677" height="25" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
